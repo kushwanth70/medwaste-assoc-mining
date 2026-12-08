@@ -1,0 +1,95 @@
+{
+  "best_k": 2,
+  "silhouette_scores": {
+    "2": 0.3014,
+    "3": 0.2388,
+    "4": 0.2323,
+    "5": 0.1233,
+    "6": 0.073
+  },
+  "pca_explained_variance_ratio": [
+    0.3961,
+    0.1981
+  ],
+  "departments": {
+    "Dental": 0,
+    "Dialysis": 0,
+    "Emergency": 0,
+    "GeneralWard": 0,
+    "ICU": 0,
+    "Maternity": 0,
+    "OT": 0,
+    "Oncology": 0,
+    "Pathology": 1,
+    "Pharmacy": 1
+  },
+  "kits": {
+    "Cluster_0": {
+      "departments": [
+        "Dental",
+        "Dialysis",
+        "Emergency",
+        "GeneralWard",
+        "ICU",
+        "Maternity",
+        "OT",
+        "Oncology"
+      ],
+      "recommended_bins": [
+        "Blue",
+        "General",
+        "Red",
+        "White",
+        "Yellow"
+      ],
+      "bin_count": 5,
+      "primary_waste_categories": [
+        "needle_sharps",
+        "syringe_no_needle",
+        "IV_tubing",
+        "gloves",
+        "blood_soiled_dressing",
+        "glass_vial",
+        "expired_medicine",
+        "anatomical_waste",
+        "cytotoxic_waste",
+        "soiled_linen",
+        "plastic_packaging",
+        "paper_waste",
+        "food_waste",
+        "pathological_specimen",
+        "dental_sharps"
+      ],
+      "design_rationale": "Cluster 0 encompasses Dental, Dialysis, Emergency, GeneralWard, ICU, Maternity, OT, Oncology. Standardizes on a 5-bin kit (Blue, General, Red, White, Yellow) capturing all frequent categories (>10% co-occurrence rate)."
+    },
+    "Cluster_1": {
+      "departments": [
+        "Pathology",
+        "Pharmacy"
+      ],
+      "recommended_bins": [
+        "Blue",
+        "General",
+        "Red",
+        "White",
+        "Yellow"
+      ],
+      "bin_count": 5,
+      "primary_waste_categories": [
+        "needle_sharps",
+        "syringe_no_needle",
+        "IV_tubing",
+        "gloves",
+        "blood_soiled_dressing",
+        "glass_vial",
+        "expired_medicine",
+        "soiled_linen",
+        "plastic_packaging",
+        "paper_waste",
+        "food_waste",
+        "pathological_specimen"
+      ],
+      "design_rationale": "Cluster 1 encompasses Pathology, Pharmacy. Standardizes on a 5-bin kit (Blue, General, Red, White, Yellow) capturing all frequent categories (>10% co-occurrence rate)."
+    }
+  }
+}

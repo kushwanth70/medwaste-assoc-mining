@@ -1,0 +1,366 @@
+{
+  "Dental": {
+    "department": "Dental",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.29,
+      "Red": 0.912,
+      "White": 0.905,
+      "Blue": 0.201,
+      "General": 0.546
+    },
+    "rationale": "Point-of-generation redesign for Dental: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams.  Deploy chair-side puncture-proof White sharps box; Blue medicine bin safely omitted from operatory.",
+    "special_instructions": [
+      "Deploy chair-side puncture-proof White sharps box; Blue medicine bin safely omitted from operatory."
+    ],
+    "top_supporting_rules": [
+      "cytotoxic_waste, food_waste -> blood_soiled_dressing (Lift=1.91, Conf=0.56, DSS=1.91)",
+      "IV_tubing, anatomical_waste, plastic_packaging -> syringe_no_needle (Lift=1.55, Conf=0.87, DSS=1.41)",
+      "cytotoxic_waste, expired_medicine, needle_sharps -> syringe_no_needle (Lift=1.46, Conf=0.81, DSS=1.20)",
+      "gloves, needle_sharps -> dental_sharps (Lift=1.08, Conf=0.98, DSS=1.08)",
+      "blood_soiled_dressing, expired_medicine, soiled_linen -> paper_waste (Lift=1.44, Conf=0.73, DSS=1.44)"
+    ]
+  },
+  "Dialysis": {
+    "department": "Dialysis",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.872,
+      "Red": 0.896,
+      "White": 0.642,
+      "Blue": 0.216,
+      "General": 0.859
+    },
+    "rationale": "Point-of-generation redesign for Dialysis: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams.  High-capacity Red contaminated tubing/dialyzer console bins; ergonomic foot pedal operation.",
+    "special_instructions": [
+      "High-capacity Red contaminated tubing/dialyzer console bins; ergonomic foot pedal operation."
+    ],
+    "top_supporting_rules": [
+      "cytotoxic_waste, paper_waste, plastic_packaging -> food_waste (Lift=1.58, Conf=0.40, DSS=1.58)",
+      "blood_soiled_dressing, dental_sharps, syringe_no_needle -> soiled_linen (Lift=1.36, Conf=0.75, DSS=1.36)",
+      "IV_tubing, dental_sharps, gloves -> soiled_linen (Lift=1.36, Conf=0.75, DSS=1.36)",
+      "IV_tubing, dental_sharps, plastic_packaging -> soiled_linen (Lift=1.33, Conf=0.74, DSS=1.33)",
+      "food_waste, glass_vial, pathological_specimen -> plastic_packaging (Lift=1.16, Conf=1.00, DSS=1.16)"
+    ]
+  },
+  "Emergency": {
+    "department": "Emergency",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.706,
+      "Red": 0.832,
+      "White": 0.749,
+      "Blue": 0.245,
+      "General": 0.561
+    },
+    "rationale": "Point-of-generation redesign for Emergency: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams. ",
+    "special_instructions": [],
+    "top_supporting_rules": [
+      "cytotoxic_waste, food_waste, needle_sharps -> glass_vial (Lift=1.48, Conf=0.63, DSS=1.42)",
+      "dental_sharps, gloves, soiled_linen -> syringe_no_needle (Lift=1.31, Conf=0.92, DSS=1.31)",
+      "cytotoxic_waste, food_waste, syringe_no_needle -> glass_vial (Lift=1.47, Conf=0.62, DSS=1.35)",
+      "cytotoxic_waste, food_waste, gloves -> glass_vial (Lift=1.46, Conf=0.62, DSS=1.35)",
+      "blood_soiled_dressing, dental_sharps, soiled_linen -> syringe_no_needle (Lift=1.26, Conf=0.89, DSS=1.26)"
+    ]
+  },
+  "GeneralWard": {
+    "department": "GeneralWard",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.616,
+      "Red": 0.703,
+      "White": 0.519,
+      "Blue": 0.243,
+      "General": 0.656
+    },
+    "rationale": "Point-of-generation redesign for GeneralWard: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams. ",
+    "special_instructions": [],
+    "top_supporting_rules": [
+      "dental_sharps, gloves, syringe_no_needle -> soiled_linen (Lift=1.33, Conf=0.82, DSS=1.33)",
+      "IV_tubing, needle_sharps, pathological_specimen -> syringe_no_needle (Lift=1.37, Conf=0.77, DSS=1.22)",
+      "cytotoxic_waste, expired_medicine, food_waste -> blood_soiled_dressing (Lift=1.40, Conf=0.66, DSS=1.40)",
+      "IV_tubing, dental_sharps, gloves -> soiled_linen (Lift=1.30, Conf=0.80, DSS=1.30)",
+      "dental_sharps, gloves, paper_waste -> soiled_linen (Lift=1.29, Conf=0.79, DSS=1.29)"
+    ]
+  },
+  "ICU": {
+    "department": "ICU",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.647,
+      "Red": 0.902,
+      "White": 0.702,
+      "Blue": 0.203,
+      "General": 0.61
+    },
+    "rationale": "Point-of-generation redesign for ICU: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams. ",
+    "special_instructions": [],
+    "top_supporting_rules": [
+      "expired_medicine, pathological_specimen, plastic_packaging -> paper_waste (Lift=1.50, Conf=0.57, DSS=1.49)",
+      "dental_sharps, glass_vial, gloves -> plastic_packaging (Lift=1.36, Conf=0.83, DSS=1.36)",
+      "cytotoxic_waste, paper_waste, pathological_specimen -> plastic_packaging (Lift=1.36, Conf=0.83, DSS=1.36)",
+      "anatomical_waste, paper_waste, plastic_packaging -> food_waste (Lift=1.54, Conf=0.46, DSS=1.54)",
+      "dental_sharps, gloves, needle_sharps -> plastic_packaging (Lift=1.31, Conf=0.80, DSS=1.31)"
+    ]
+  },
+  "Maternity": {
+    "department": "Maternity",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "General"
+    ],
+    "omitted_bins": [
+      "Blue"
+    ],
+    "bin_reduction_count": 1,
+    "bin_max_frequencies": {
+      "Yellow": 0.731,
+      "Red": 0.832,
+      "White": 0.604,
+      "Blue": 0.15,
+      "General": 0.598
+    },
+    "rationale": "Point-of-generation redesign for Maternity: Configured with a targeted 4-bin kit (Yellow, Red, White, General). Safely removes redundant bins: Blue (peak frequency 15.0%), below the 18% clinical generation threshold. This eliminates vacant bin clutter and prevents accidental missegregation. ",
+    "special_instructions": [],
+    "top_supporting_rules": [
+      "cytotoxic_waste, needle_sharps, paper_waste -> anatomical_waste (Lift=1.59, Conf=0.53, DSS=1.59)",
+      "IV_tubing, dental_sharps -> paper_waste (Lift=1.52, Conf=0.58, DSS=1.52)",
+      "blood_soiled_dressing, cytotoxic_waste, paper_waste -> anatomical_waste (Lift=1.51, Conf=0.50, DSS=1.51)",
+      "expired_medicine, food_waste, glass_vial -> needle_sharps (Lift=1.30, Conf=0.78, DSS=1.30)",
+      "anatomical_waste, expired_medicine, needle_sharps -> IV_tubing (Lift=1.27, Conf=0.83, DSS=1.15)"
+    ]
+  },
+  "OT": {
+    "department": "OT",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "General"
+    ],
+    "omitted_bins": [
+      "Blue"
+    ],
+    "bin_reduction_count": 1,
+    "bin_max_frequencies": {
+      "Yellow": 0.751,
+      "Red": 0.875,
+      "White": 0.784,
+      "Blue": 0.163,
+      "General": 0.651
+    },
+    "rationale": "Point-of-generation redesign for OT: Configured with a targeted 4-bin kit (Yellow, Red, White, General). Safely removes redundant bins: Blue (peak frequency 16.3%), below the 18% clinical generation threshold. This eliminates vacant bin clutter and prevents accidental missegregation. ",
+    "special_instructions": [],
+    "top_supporting_rules": [
+      "anatomical_waste, expired_medicine, pathological_specimen -> glass_vial (Lift=1.31, Conf=0.73, DSS=1.31)",
+      "anatomical_waste, expired_medicine, glass_vial -> plastic_packaging (Lift=1.26, Conf=0.82, DSS=1.26)",
+      "anatomical_waste, food_waste, paper_waste -> plastic_packaging (Lift=1.24, Conf=0.81, DSS=1.24)",
+      "dental_sharps, needle_sharps, syringe_no_needle -> IV_tubing (Lift=1.22, Conf=0.85, DSS=1.22)",
+      "IV_tubing, dental_sharps, soiled_linen -> syringe_no_needle (Lift=1.23, Conf=0.81, DSS=1.23)"
+    ]
+  },
+  "Oncology": {
+    "department": "Oncology",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [],
+    "bin_reduction_count": 0,
+    "bin_max_frequencies": {
+      "Yellow": 0.9,
+      "Red": 0.91,
+      "White": 0.578,
+      "Blue": 0.201,
+      "General": 0.567
+    },
+    "rationale": "Point-of-generation redesign for Oncology: Configured with a targeted 5-bin kit (Yellow, Red, White, Blue, General). Retains all 5 standard bins due to high clinical heterogeneity across operative and intensive care streams.  Mandate dedicated, labeled Yellow cytotoxic receptacle with spill kit at chemotherapy station.",
+    "special_instructions": [
+      "Mandate dedicated, labeled Yellow cytotoxic receptacle with spill kit at chemotherapy station."
+    ],
+    "top_supporting_rules": [
+      "anatomical_waste, needle_sharps, paper_waste -> food_waste (Lift=1.54, Conf=0.45, DSS=1.54)",
+      "needle_sharps, pathological_specimen, soiled_linen -> plastic_packaging (Lift=1.35, Conf=0.76, DSS=1.35)",
+      "anatomical_waste, paper_waste, soiled_linen -> food_waste (Lift=1.50, Conf=0.44, DSS=1.50)",
+      "pathological_specimen, soiled_linen -> IV_tubing, plastic_packaging (Lift=1.43, Conf=0.59, DSS=1.37)",
+      "pathological_specimen, soiled_linen -> needle_sharps, plastic_packaging (Lift=1.46, Conf=0.49, DSS=1.43)"
+    ]
+  },
+  "Pathology": {
+    "department": "Pathology",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "General"
+    ],
+    "omitted_bins": [
+      "Blue"
+    ],
+    "bin_reduction_count": 1,
+    "bin_max_frequencies": {
+      "Yellow": 0.916,
+      "Red": 0.906,
+      "White": 0.896,
+      "Blue": 0.118,
+      "General": 0.603
+    },
+    "rationale": "Point-of-generation redesign for Pathology: Configured with a targeted 4-bin kit (Yellow, Red, White, General). Safely removes redundant bins: Blue (peak frequency 11.8%), below the 18% clinical generation threshold. This eliminates vacant bin clutter and prevents accidental missegregation.  Reinforced Yellow formalin/specimen station + Red plasticware bins; Blue bin omitted.",
+    "special_instructions": [
+      "Reinforced Yellow formalin/specimen station + Red plasticware bins; Blue bin omitted."
+    ],
+    "top_supporting_rules": [
+      "blood_soiled_dressing, expired_medicine, food_waste -> paper_waste (Lift=1.54, Conf=0.93, DSS=1.54)",
+      "expired_medicine, food_waste, paper_waste -> blood_soiled_dressing (Lift=1.82, Conf=0.54, DSS=1.82)",
+      "glass_vial, gloves -> pathological_specimen (Lift=1.08, Conf=0.99, DSS=1.08)",
+      "glass_vial -> gloves, pathological_specimen (Lift=1.09, Conf=0.95, DSS=1.09)",
+      "glass_vial, pathological_specimen -> gloves (Lift=1.09, Conf=0.98, DSS=0.98)"
+    ]
+  },
+  "Pharmacy": {
+    "department": "Pharmacy",
+    "baseline_bins": [
+      "Yellow",
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "recommended_bins": [
+      "Red",
+      "White",
+      "Blue",
+      "General"
+    ],
+    "omitted_bins": [
+      "Yellow"
+    ],
+    "bin_reduction_count": 1,
+    "bin_max_frequencies": {
+      "Yellow": 0.119,
+      "Red": 0.573,
+      "White": 0.645,
+      "Blue": 0.841,
+      "General": 0.759
+    },
+    "rationale": "Point-of-generation redesign for Pharmacy: Configured with a targeted 4-bin kit (Red, White, Blue, General). Safely removes redundant bins: Yellow (peak frequency 11.9%), below the 18% clinical generation threshold. This eliminates vacant bin clutter and prevents accidental missegregation.  Dual Blue expired pharma lockbox + General bin; Yellow biohazard bin omitted from dispensary.",
+    "special_instructions": [
+      "Dual Blue expired pharma lockbox + General bin; Yellow biohazard bin omitted from dispensary."
+    ],
+    "top_supporting_rules": [
+      "food_waste, gloves, needle_sharps -> syringe_no_needle (Lift=2.36, Conf=0.41, DSS=2.08)",
+      "food_waste, paper_waste, syringe_no_needle -> gloves (Lift=1.45, Conf=0.83, DSS=1.39)",
+      "paper_waste, soiled_linen, syringe_no_needle -> gloves (Lift=1.45, Conf=0.83, DSS=1.33)",
+      "food_waste, needle_sharps, syringe_no_needle -> gloves (Lift=1.43, Conf=0.82, DSS=1.32)",
+      "cytotoxic_waste, plastic_packaging, soiled_linen -> gloves (Lift=1.43, Conf=0.82, DSS=1.28)"
+    ]
+  }
+}

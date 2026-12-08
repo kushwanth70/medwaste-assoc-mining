@@ -1,0 +1,30 @@
+{
+  "n_runs": 300,
+  "compliance_rate": 0.75,
+  "random_seed": 42,
+  "baseline_contamination_rate": {
+    "mean": 0.5488,
+    "std": 0.0028,
+    "ci_90": [
+      0.5439,
+      0.5534
+    ]
+  },
+  "redesign_contamination_rate": {
+    "mean": 0.2549,
+    "std": 0.0024,
+    "ci_90": [
+      0.2511,
+      0.2591
+    ]
+  },
+  "projected_contamination_reduction_percent": {
+    "label": "PROJECTED",
+    "mean": 53.55,
+    "range_90_ci": [
+      52.7,
+      54.33
+    ]
+  },
+  "definition": "A contamination risk event occurs when a multi-category collection event experiences point-of-generation missegregation or lacks workflow-tailored kit containment."
+}

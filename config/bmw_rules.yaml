@@ -1,0 +1,78 @@
+# India Bio-Medical Waste Management Rules 2016, Schedule I
+# Bin colour coding for waste categories
+# SOURCE: BMWM Rules 2016, Ministry of Environment, Forest and Climate Change, India
+
+meta:
+  version: "1.0"
+  regulatory_basis: "Bio-Medical Waste Management Rules 2016, Schedule I"
+  note: "SIMULATED calibration - not official hospital data"
+
+# Waste category -> prescribed bin colour mapping (Baseline)
+category_bin_mapping:
+  needle_sharps: "White"           # Schedule I: Category 6 - sharps
+  syringe_no_needle: "Red"         # Schedule I: Category 4 - contaminated recyclable
+  IV_tubing: "Red"                 # Schedule I: Category 4 - contaminated recyclable
+  gloves: "Red"                    # Schedule I: Category 4 - contaminated recyclable
+  blood_soiled_dressing: "Yellow"  # Schedule I: Category 1 - human anatomical/pathological
+  glass_vial: "White"              # Schedule I: Category 6 - sharps/glass
+  expired_medicine: "Blue"         # Schedule I: Category 5 - discarded medicines
+  anatomical_waste: "Yellow"       # Schedule I: Category 1 - human anatomical waste
+  cytotoxic_waste: "Yellow"        # Schedule I: Category 2 - cytotoxic/chemical waste
+  soiled_linen: "Yellow"           # Schedule I: Category 3 - waste from isolation ward
+  plastic_packaging: "General"     # Non-hazardous packaging
+  paper_waste: "General"           # Non-hazardous
+  food_waste: "General"            # Non-hazardous
+  pathological_specimen: "Yellow"  # Schedule I: Category 1 - pathological waste
+  dental_sharps: "White"           # Schedule I: Category 6 - sharps
+
+# Bin colours and their descriptions
+bin_colours:
+  Yellow:
+    description: "Anatomical, pathological, cytotoxic, and chemical waste"
+    treatment: "Incineration / deep burial"
+    schedule_categories: [1, 2, 3]
+  Red:
+    description: "Contaminated recyclable waste (syringes, IV bags, tubing, gloves)"
+    treatment: "Autoclaving / microwaving / chemical treatment then recycling"
+    schedule_categories: [4]
+  White:
+    description: "Sharps (needles, blades, glass vials, scalpels)"
+    treatment: "Autoclaving + shredding / encapsulation"
+    schedule_categories: [6]
+  Blue:
+    description: "Glassware, metallic implants, discarded medicines"
+    treatment: "Disinfection + recycling / incineration for medicines"
+    schedule_categories: [5]
+  General:
+    description: "Non-hazardous municipal waste (packaging, paper, food)"
+    treatment: "Municipal solid waste stream"
+    schedule_categories: []
+
+# Baseline bin layout (prescribed category rules - universal 5-bin setup)
+baseline_bin_layout:
+  bins_present: ["Yellow", "Red", "White", "Blue", "General"]
+  note: "BMWM 2016 baseline assumes all standard bins are prescribed uniformly"
+
+# Mining thresholds
+mining:
+  default_min_support: 0.005
+  default_min_confidence: 0.40
+  default_min_lift: 1.0
+  fpgrowth_min_support: 0.005
+  apriori_min_support: 0.005
+  apriori_sample_size: 10000
+  max_itemset_length: 4
+
+# Composite ranking weights (sum = 1.0)
+composite_rank_weights:
+  lift: 0.40
+  confidence: 0.30
+  department_specificity_score: 0.20
+  support: 0.10
+
+# Simulation defaults
+simulation:
+  n_runs: 1000
+  random_seed: 42
+  compliance_rates: [0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90]
+  default_compliance_rate: 0.75

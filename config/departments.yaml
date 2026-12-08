@@ -1,0 +1,259 @@
+# Department profiles for synthetic data generation
+# Probabilities represent marginal chance of each waste category appearing in a collection transaction
+# Calibrated to published health-care waste survey literature (see data/sources.md)
+# All data is explicitly SIMULATED for academic research.
+
+meta:
+  note: "SIMULATED DATA - probabilities calibrated to WHO and CPCB hospital profiles"
+  random_seed: 42
+  total_transactions: 30000
+  noise_fraction: 0.10
+
+departments:
+  ICU:
+    weight: 0.15
+    shift_multipliers: {morning: 1.2, afternoon: 1.0, night: 0.8}
+    category_probabilities:
+      needle_sharps: 0.75
+      syringe_no_needle: 0.80
+      IV_tubing: 0.85
+      gloves: 0.90
+      blood_soiled_dressing: 0.60
+      glass_vial: 0.50
+      expired_medicine: 0.20
+      anatomical_waste: 0.05
+      cytotoxic_waste: 0.15
+      soiled_linen: 0.70
+      plastic_packaging: 0.65
+      paper_waste: 0.40
+      food_waste: 0.30
+      pathological_specimen: 0.10
+      dental_sharps: 0.01
+    hidden_patterns:
+      - items: [IV_tubing, syringe_no_needle, gloves]
+        boost_factor: 2.5
+        label: "H3"
+
+  OT:
+    weight: 0.12
+    shift_multipliers: {morning: 1.5, afternoon: 1.2, night: 0.3}
+    category_probabilities:
+      needle_sharps: 0.85
+      syringe_no_needle: 0.70
+      IV_tubing: 0.75
+      gloves: 0.95
+      blood_soiled_dressing: 0.80
+      glass_vial: 0.60
+      expired_medicine: 0.15
+      anatomical_waste: 0.40
+      cytotoxic_waste: 0.10
+      soiled_linen: 0.80
+      plastic_packaging: 0.70
+      paper_waste: 0.50
+      food_waste: 0.05
+      pathological_specimen: 0.20
+      dental_sharps: 0.01
+    hidden_patterns: []
+
+  Emergency:
+    weight: 0.13
+    shift_multipliers: {morning: 1.1, afternoon: 1.1, night: 1.0}
+    category_probabilities:
+      needle_sharps: 0.80
+      syringe_no_needle: 0.75
+      IV_tubing: 0.70
+      gloves: 0.90
+      blood_soiled_dressing: 0.75
+      glass_vial: 0.45
+      expired_medicine: 0.25
+      anatomical_waste: 0.10
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.60
+      plastic_packaging: 0.60
+      paper_waste: 0.45
+      food_waste: 0.20
+      pathological_specimen: 0.15
+      dental_sharps: 0.02
+    hidden_patterns: []
+
+  Pathology:
+    weight: 0.08
+    shift_multipliers: {morning: 1.3, afternoon: 1.1, night: 0.6}
+    category_probabilities:
+      needle_sharps: 0.60
+      syringe_no_needle: 0.50
+      IV_tubing: 0.20
+      gloves: 0.90
+      blood_soiled_dressing: 0.30
+      glass_vial: 0.80
+      expired_medicine: 0.10
+      anatomical_waste: 0.15
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.20
+      plastic_packaging: 0.55
+      paper_waste: 0.65
+      food_waste: 0.15
+      pathological_specimen: 0.90
+      dental_sharps: 0.01
+    hidden_patterns:
+      - items: [pathological_specimen, glass_vial, gloves]
+        boost_factor: 2.8
+        label: "H5"
+
+  Dialysis:
+    weight: 0.09
+    shift_multipliers: {morning: 1.2, afternoon: 1.3, night: 0.5}
+    category_probabilities:
+      needle_sharps: 0.70
+      syringe_no_needle: 0.65
+      IV_tubing: 0.80
+      gloves: 0.85
+      blood_soiled_dressing: 0.75
+      glass_vial: 0.30
+      expired_medicine: 0.20
+      anatomical_waste: 0.05
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.60
+      plastic_packaging: 0.70
+      paper_waste: 0.35
+      food_waste: 0.25
+      pathological_specimen: 0.10
+      dental_sharps: 0.01
+    hidden_patterns:
+      - items: [blood_soiled_dressing, gloves, plastic_packaging]
+        boost_factor: 2.5
+        label: "H4"
+
+  Maternity:
+    weight: 0.10
+    shift_multipliers: {morning: 1.1, afternoon: 1.0, night: 0.9}
+    category_probabilities:
+      needle_sharps: 0.65
+      syringe_no_needle: 0.60
+      IV_tubing: 0.70
+      gloves: 0.90
+      blood_soiled_dressing: 0.70
+      glass_vial: 0.40
+      expired_medicine: 0.15
+      anatomical_waste: 0.35
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.80
+      plastic_packaging: 0.65
+      paper_waste: 0.40
+      food_waste: 0.50
+      pathological_specimen: 0.20
+      dental_sharps: 0.01
+    hidden_patterns: []
+
+  GeneralWard:
+    weight: 0.14
+    shift_multipliers: {morning: 1.1, afternoon: 1.0, night: 0.9}
+    category_probabilities:
+      needle_sharps: 0.55
+      syringe_no_needle: 0.60
+      IV_tubing: 0.65
+      gloves: 0.75
+      blood_soiled_dressing: 0.50
+      glass_vial: 0.35
+      expired_medicine: 0.25
+      anatomical_waste: 0.05
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.65
+      plastic_packaging: 0.70
+      paper_waste: 0.60
+      food_waste: 0.60
+      pathological_specimen: 0.05
+      dental_sharps: 0.01
+    hidden_patterns: []
+
+  Pharmacy:
+    weight: 0.06
+    shift_multipliers: {morning: 1.2, afternoon: 1.1, night: 0.7}
+    category_probabilities:
+      needle_sharps: 0.20
+      syringe_no_needle: 0.15
+      IV_tubing: 0.10
+      gloves: 0.60
+      blood_soiled_dressing: 0.05
+      glass_vial: 0.70
+      expired_medicine: 0.90
+      anatomical_waste: 0.01
+      cytotoxic_waste: 0.10
+      soiled_linen: 0.05
+      plastic_packaging: 0.80
+      paper_waste: 0.75
+      food_waste: 0.10
+      pathological_specimen: 0.02
+      dental_sharps: 0.01
+    hidden_patterns: []
+
+  Oncology:
+    weight: 0.07
+    shift_multipliers: {morning: 1.2, afternoon: 1.1, night: 0.7}
+    category_probabilities:
+      needle_sharps: 0.65
+      syringe_no_needle: 0.80
+      IV_tubing: 0.75
+      gloves: 0.90
+      blood_soiled_dressing: 0.40
+      glass_vial: 0.55
+      expired_medicine: 0.20
+      anatomical_waste: 0.10
+      cytotoxic_waste: 0.85
+      soiled_linen: 0.50
+      plastic_packaging: 0.60
+      paper_waste: 0.45
+      food_waste: 0.30
+      pathological_specimen: 0.15
+      dental_sharps: 0.01
+    hidden_patterns:
+      - items: [cytotoxic_waste, gloves, syringe_no_needle]
+        boost_factor: 3.5
+        label: "H1"
+
+  Dental:
+    weight: 0.06
+    shift_multipliers: {morning: 1.3, afternoon: 1.1, night: 0.6}
+    category_probabilities:
+      needle_sharps: 0.75
+      syringe_no_needle: 0.60
+      IV_tubing: 0.10
+      gloves: 0.95
+      blood_soiled_dressing: 0.30
+      glass_vial: 0.25
+      expired_medicine: 0.20
+      anatomical_waste: 0.15
+      cytotoxic_waste: 0.05
+      soiled_linen: 0.20
+      plastic_packaging: 0.60
+      paper_waste: 0.55
+      food_waste: 0.10
+      pathological_specimen: 0.05
+      dental_sharps: 0.90
+    hidden_patterns:
+      - items: [needle_sharps, dental_sharps, gloves]
+        boost_factor: 3.0
+        label: "H2"
+
+# Validation Ground Truth Hidden Patterns
+hidden_patterns_ground_truth:
+  H1:
+    department: Oncology
+    items: [cytotoxic_waste, gloves, syringe_no_needle]
+    min_expected_lift: 3.0
+  H2:
+    department: Dental
+    items: [needle_sharps, dental_sharps, gloves]
+    min_expected_lift: 2.8
+  H3:
+    department: ICU
+    items: [IV_tubing, syringe_no_needle, gloves]
+    min_expected_lift: 2.2
+  H4:
+    department: Dialysis
+    items: [blood_soiled_dressing, gloves, plastic_packaging]
+    min_expected_lift: 2.2
+  H5:
+    department: Pathology
+    items: [pathological_specimen, glass_vial, gloves]
+    min_expected_lift: 2.5

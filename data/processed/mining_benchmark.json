@@ -1,0 +1,10 @@
+{
+  "sample_size": 10000,
+  "total_records": 30000,
+  "min_support": 0.005,
+  "sample_apriori_time_sec": 0.0739,
+  "sample_fpgrowth_time_sec": 0.1505,
+  "sample_speedup_factor": 0.49,
+  "full_fpgrowth_time_sec": 0.309,
+  "total_frequent_itemsets": 1513
+}
